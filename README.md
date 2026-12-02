@@ -1,7 +1,6 @@
 # litemall A+B 测试项目
 
-开源商城 litemall（GitHub `linlinjava/litemall`）的测试代码：项目 A 测用户端接口（Python + requests + Pytest + Allure），项目 B 测管理后台（Python + Playwright + Page Object）。对应简历《罗嘉兴-上海软件测试实习生-新简历AB-litemall版》里的两个项目。
-
+开源商城 litemall（GitHub `linlinjava/litemall`）的测试代码：项目 A 测用户端接口（Python + requests + Pytest + Allure），项目 B 测管理后台（Python + Playwright + Page Object）。
 ## 被测系统
 
 - 后端 litemall-all：http://localhost:8080（/wx/\* 用户端 + /admin/\* 管理端）
